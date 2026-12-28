@@ -1,4 +1,7 @@
-<p><img src="assets/banner.svg" alt="Krish Gaur, full stack and AI developer" width="100%"></p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Krish Gaur, full stack and AI developer" width="100%">
+</picture></p>
 
 I'm a final-year B.Tech Computer Science student at The NorthCap University, Gurugram, graduating in 2027. I build web pages, the backends behind them, and apps that put AI to practical use.
 
@@ -6,9 +9,15 @@ I'm a final-year B.Tech Computer Science student at The NorthCap University, Gur
 
 ## Kaarigo
 
-<p><img src="assets/kaarigo.svg" alt="How Kaarigo works: U2-Net cuts the product out of its photo, Whisper turns the Hindi voice note into text, and Gemini, with Groq as backup, writes a listing in Hindi and English" width="100%"></p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kaarigo-dark.svg">
+  <img src="assets/kaarigo-light.svg" alt="How Kaarigo works: U2-Net cuts the product out of its photo, Whisper turns the Hindi voice note into text, and Gemini, with Groq as backup, writes a listing in Hindi and English" width="100%">
+</picture></p>
 
-<p><img src="assets/kaarigo-screens.png" alt="Three Kaarigo app screens: adding a new product with its name, price and stock; the product page with steps to add a photo, describe it by voice, set a price and go on sale; and the artisan's shop in Hindi with product photos and prices" width="100%"></p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kaarigo-screens-dark.png">
+  <img src="assets/kaarigo-screens-light.png" alt="Three Kaarigo app screens: adding a new product with its name, price and stock; the product page with steps to add a photo, describe it by voice, set a price and go on sale; and the artisan's shop in Hindi with product photos and prices" width="100%">
+</picture></p>
 
 An app that helps artisans put their products online. They take a photo, describe the product aloud in Hindi, and get back a listing in Hindi and English. It's my final-year project, built in a team of three from a Smart India Hackathon problem statement.
 
